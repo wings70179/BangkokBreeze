@@ -22,6 +22,20 @@
     <div class="page active" id="page-0">
       <div class="cover">
 
+        <!-- ✦ Floating sparkles -->
+        <div class="float-sparkles" aria-hidden="true">
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+        </div>
+
         <!-- Background decoration SVG -->
         <svg class="cover__deco" viewBox="0 0 390 700" xmlns="http://www.w3.org/2000/svg">
           <!-- Palm trees left -->
@@ -91,6 +105,18 @@
           </p>
 
           <div class="cover__date">6/11 — 6/16 · 2026</div>
+
+          <!-- Countdown -->
+          <div class="cover__countdown">
+            <p class="cover__countdown-label">距離出發還有</p>
+            <div class="cover__countdown-digits" id="countdown">──</div>
+          </div>
+
+          <!-- Start button -->
+          <button class="cover__start-btn" id="start-btn">
+            探索行程
+            <span class="cover__start-arrow">→</span>
+          </button>
         </div>
 
       </div>
@@ -156,9 +182,15 @@
           <li class="tl-item">
             <span class="tl-item__time">20:45</span>
             <span class="tl-item__dot-wrap"><span class="tl-item__dot tl-item__dot--highlight"></span></span>
-            <span class="tl-item__text">
+            <span class="tl-item__text" style="position: relative;">
               <strong>起飛 ✈️</strong>
               <span class="tl-item__sub">玩憤怒鳥、吃飯、看電影</span>
+              <div class="speech-bubble tl-bubble-wrap" style="position: absolute;right:-10px;top:-30px;">
+                <svg width="140" height="71" viewBox="0 0 190 71" fill="none">
+                  <rect x="2" y="2" width="156" height="54" rx="13" fill="#E8F7F5" stroke="#A8D8D0" stroke-width="1.5"/>
+                  <path d="M18,50 L8,71 L36,50 Z" fill="#E8F7F5" stroke="#A8D8D0" stroke-width="1.5" stroke-linejoin="round" paint-order="stroke"/>
+                </svg>
+                <div class="speech-bubble__text" style="left:-17px;top:4px;">出發囉 ✈️<br>家鄉我來了～<br></div></div>
             </span>
           </li>
           <li class="tl-item">
@@ -173,7 +205,7 @@
           <p class="day-footer-note__text">
             <strong style="font-size: 1.4em;">6/12 01:00 抵達飯店</strong>
             <img src="images/AvaniHotel.webp">
-              <a href="https://maps.app.goo.gl/p3yKQFZ5ZANCYm2U6">Avani Sukhumvit Hotel 素坤逸安凡尼酒店</a><br>
+              <a href="https://maps.app.goo.gl/p3yKQFZ5ZANCYm2U6" target="_blank">Avani Sukhumvit Hotel 素坤逸安凡尼酒店</a><br>
               ✔︎游泳池 ✔︎按摩SPA ✔︎健身房<br>
               Check In + 7-11 巡禮<br>
             <span class="accent">（沒有三點應該無法睡）</span>
@@ -252,16 +284,25 @@
           <li class="tl-item">
             <span class="tl-item__time">14:30</span>
             <span class="tl-item__dot-wrap"><span class="tl-item__dot"></span></span>
-            <span class="tl-item__text">
+            <span class="tl-item__text" style="position: relative;">
               按摩一條街 💆
-              <span class="tl-item__sub">150P起，全泰國最便宜</span>
+              <!--<span class="tl-item__sub">150P起，全泰國最便宜</span>-->
+              <div class="speech-bubble tl-bubble-wrap" style="position: absolute;right:0;top:-30px;">
+                <svg width="148" height="71" viewBox="0 0 188 71" fill="none">
+                  <rect x="2" y="2" width="184" height="54" rx="13" fill="#E8F7F5" stroke="#A8D8D0" stroke-width="1.5"/>
+                  <!--<path d="M29, 51 L7, 57 L29, 62 Z" fill="#E8F7F5" stroke="#A8D8D0" stroke-width="1.5" stroke-linejoin="round" paint-order="stroke"/>-->
+                </svg>
+                  <div class="speech-bubble__text" style="top:4px;">
+                    150P起 全泰最便宜!<br>一定要按到爽<br>
+                  </div>
+              </div>
             </span>
           </li>
           <li class="tl-item">
             <span class="tl-item__time">16:30</span>
             <span class="tl-item__dot-wrap"><span class="tl-item__dot"></span></span>
             <span class="tl-item__text">
-              <a href="https://maps.app.goo.gl/c4bjM5o995zm5nJH8"><strong>Central Village Outlet</strong></a><br>
+              <a href="https://maps.app.goo.gl/c4bjM5o995zm5nJH8" target="_blank"><strong>Central Village Outlet</strong></a><br>
               <span class="tl-item__sub">Century On Nut站[1號出口]<br>
                 搭麵包車 <span class="transicon" style="background-color: rgb(0, 165, 80);">552B VAN</span>Suvarnabhumi 前往 Opposite Krirk University站 (約56分/38站)</span>
               <img src="images/CVO-1.webp">
@@ -279,11 +320,11 @@
             <span class="tl-item__time">19:15</span>
             <span class="tl-item__dot-wrap"><span class="tl-item__dot tl-item__dot--highlight"></span></span>
             <span class="tl-item__text">
-              <a href="https://maps.app.goo.gl/z1PYCifYErbU1UVQA"><strong>朱拉隆功大學夜市</strong></a><br>
+              <a href="https://maps.app.goo.gl/z1PYCifYErbU1UVQA" target="_blank"><strong>朱拉隆功大學夜市</strong></a><br>
               <span class="tl-item__sub">
                 <span class="transicon" style="background-color:rgb(126, 23, 26);">機場快捷 到 Phaya Thai</span> → 
                 <span class="transicon" style="background-color:#689d33;">BTS淺綠線 到 Siam</span> → 
-                <span class="transicon" style="background-color:#0c6762;">BTS深綠線 到 National Stadium(國家體育館站)</span> → 轉計程車到 <a href="https://maps.app.goo.gl/VqDNG44EXPu5JuJd7">J Aoi Som Tom 快炒店</a></span>
+                <span class="transicon" style="background-color:#0c6762;">BTS深綠線 到 National Stadium(國家體育館站)</span> → 轉計程車到 <a href="https://maps.app.goo.gl/VqDNG44EXPu5JuJd7" target="_blank">J Aoi Som Tom 快炒店</a></span>
             </span>
           </li>
           <li class="tl-item">
@@ -354,17 +395,24 @@
           <li class="tl-item">
             <span class="tl-item__time">10:30</span>
             <span class="tl-item__dot-wrap"><span class="tl-item__dot tl-item__dot--highlight"></span></span>
-            <span class="tl-item__text">
-              <a href="https://maps.app.goo.gl/c4bjM5o995zm5nJH8"><strong>Bang Krachao 曼谷之肺🌿</strong></a><br>
+            <span class="tl-item__text" style="position:relative;">
+              <a href="https://maps.app.goo.gl/c4bjM5o995zm5nJH8" target="_blank"><strong>Bang Krachao 曼谷之肺🌿</strong></a><br>
               <span class="tl-item__sub">(搭計程車到 <strong>BANG NA 碼頭</strong>，搭船到對岸)<br>位於昭披耶河環繞的蔥鬱半島，保留了原始熱帶紅樹林與果園</span>
-              <img src="images/BangKrachao.jpeg">
+              <div class="speech-bubble tl-bubble-wrap" style="position:absolute;left:130px;top:95px;">
+                <svg width="116" height="71" viewBox="0 0 196 71" fill="none">
+                  <rect x="2" y="2" width="152" height="54" rx="13" fill="#E8F7F5" stroke="#A8D8D0" stroke-width="1.5"/>
+                  <path d="M18,50 L14,71 L36,50 Z" fill="#E8F7F5" stroke="#A8D8D0" stroke-width="1.5" stroke-linejoin="round" paint-order="stroke"/>
+                </svg>
+                <div class="speech-bubble__text" style="left: -18px;top: 6px;">吸收芬多精<br></div>
+              </div>
+              <img src="images/BangKrachao.jpeg" style="margin-top: 10px;">
             </span>
           </li>
           <li class="tl-item">
             <span class="tl-item__time">11:30</span>
             <span class="tl-item__dot-wrap"><span class="tl-item__dot tl-item__dot--highlight"></span></span>
             <span class="tl-item__text">
-              租腳踏車 <br>騎車遊覽🚲 <a href="https://maps.app.goo.gl/WM8HVybJvxa2osGh8"><strong>邦南彭週末水上市場</strong></a><br>
+              租腳踏車 騎車遊覽🚲 <br><a href="https://maps.app.goo.gl/WM8HVybJvxa2osGh8" target="_blank"><strong>邦南彭週末水上市場</strong></a><br>
               <img src="images/BNP-2.jpeg"><img src="images/BNP-1.jpeg">
               <span class="tl-item__sub">沿途多咖啡廳可停留，預計半天</span>
             </span>
@@ -378,7 +426,7 @@
             <span class="tl-item__time">16:40</span>
             <span class="tl-item__dot-wrap"><span class="tl-item__dot"></span></span>
             <span class="tl-item__text">
-              <a href="https://maps.app.goo.gl/4v3onKevYETAxVc7A"><strong>Save On Go 夜市(Bang Na)</strong></a>
+              <a href="https://maps.app.goo.gl/4v3onKevYETAxVc7A" target="_blank"><strong>Save On Go 夜市(Bang Na)</strong></a>
               <span class="tl-item__sub">抵達碼頭後搭計程車前往夜市，在這之前可以先按摩 💆</span>
               <img src="images/saveongo-1.jpeg">
               <img src="images/saveongo-2.jpeg">
@@ -457,7 +505,7 @@
             <span class="tl-item__time" style="text-align: center;">09:30<br> ⦙ <br>12:30</span>
             <span class="tl-item__dot-wrap"><span class="tl-item__dot tl-item__dot--highlight"></span></span>
             <span class="tl-item__text">出發前往大城 🦁<br>
-              <a href="https://maps.app.goo.gl/PQA2QdEpQVfsmbxm7"><strong>Sriayuthaya Lion Park</strong></a><br>
+              <a href="https://maps.app.goo.gl/PQA2QdEpQVfsmbxm7" target="_blank"><strong>Sriayuthaya Lion Park</strong></a><br>
               <img src="images/zoo-1.jpeg">
               <img src="images/zoo-3.jpeg">
             </span>
@@ -466,7 +514,7 @@
             <span class="tl-item__time">13:10</span>
             <span class="tl-item__dot-wrap"><span class="tl-item__dot tl-item__dot--highlight"></span></span>
             <span class="tl-item__text">
-              <a href="https://maps.app.goo.gl/1MApSBRUMWSpPoxt6"><strong>Ayutthaya Retreat</strong></a> 吃午餐 🍜
+              <a href="https://maps.app.goo.gl/1MApSBRUMWSpPoxt6" target="_blank"><strong>Ayutthaya Retreat</strong></a> 吃午餐 🍜
               <img src="images/Ayutthaya-4.jpeg">
               <img src="images/Ayutthaya.jpeg">
               <img src="images/Ayutthaya-2.jpeg">
@@ -486,7 +534,7 @@
             <span class="tl-item__time">17:30</span>
             <span class="tl-item__dot-wrap"><span class="tl-item__dot"></span></span>
             <span class="tl-item__text">
-              <a href="https://maps.app.goo.gl/jnET5EP1iHzE3X9K6">Roti Sai Mai Abeedeen Pranom</a><br>
+              <a href="https://maps.app.goo.gl/jnET5EP1iHzE3X9K6" target="_blank">Roti Sai Mai Abeedeen Pranom</a><br>
               買 <strong>糖絲捲餅</strong>
               <img src="images/roti-1.webp">
               <img src="images/roti-2.jpeg">
@@ -495,9 +543,15 @@
           <li class="tl-item">
             <span class="tl-item__time">19:00</span>
             <span class="tl-item__dot-wrap"><span class="tl-item__dot"></span></span>
-            <span class="tl-item__text">
-              抵達 <a href="https://maps.app.goo.gl/nU9TLZt622Jn2wX97"><strong>Owl Market 貓頭鷹夜市 🦉🌙</strong></a><br>
+            <span class="tl-item__text" style="position: relative;">
+              抵達 <a href="https://maps.app.goo.gl/nU9TLZt622Jn2wX97" target="_blank"><strong>Owl Market 貓頭鷹夜市 🦉🌙</strong></a><br>
               <span class="tl-item__sub">二手古著 / 跳蚤市場 / 美食有的沒的一大堆</span>
+              <div class="speech-bubble tl-bubble-wrap" style="position: absolute;left:20px;top:60px;">
+                <svg width="110" height="61" viewBox="0 0 180 81" fill="none">
+                  <rect x="2" y="2" width="156" height="54" rx="13" fill="#E8F7F5" stroke="#A8D8D0" stroke-width="1.5"/>
+                  <path d="M124,50 L152,71 L142,50 Z" fill="#E8F7F5" stroke="#A8D8D0" stroke-width="1.5" stroke-linejoin="round" paint-order="stroke"/></svg>
+                  <div class="speech-bubble__text" style="left:-10px;">看看這個燈<br></div>
+              </div>
               <img src="images/owl-2.png">
             </span>
           </li>
@@ -505,7 +559,7 @@
             <span class="tl-item__time">21:30</span>
             <span class="tl-item__dot-wrap"><span class="tl-item__dot"></span></span>
             <span class="tl-item__text">
-              回飯店(U Sathorn)附近的 <a href="https://maps.app.goo.gl/FiEqCfmcdf436XT37"><br><span></span><strong>SABAI THAI</strong></a> 按摩 💆
+              回飯店(U Sathorn)附近的 <a href="https://maps.app.goo.gl/FiEqCfmcdf436XT37" target="_blank"><br><span></span><strong>SABAI THAI</strong></a> 按摩 💆
               <img src="images/SABAITHAI.jpeg">
             </span>
           </li>
@@ -566,7 +620,7 @@
 
         <ul class="timeline">
           <li class="tl-item">
-            <span class="tl-item__time">09:30<br> ⦙ <br>11:30</span>
+            <span class="tl-item__time" style="text-align: center;">09:30<br> ⦙ <br>11:30</span>
             <span class="tl-item__dot-wrap"><span class="tl-item__dot"></span></span>
             <span class="tl-item__text">起床 悠閒用餐 🍽️
               <img src="images/sau-2.webp">
@@ -583,11 +637,11 @@
             <span class="tl-item__time">14:00</span>
             <span class="tl-item__dot-wrap"><span class="tl-item__dot tl-item__dot--highlight"></span></span>
             <span class="tl-item__text">
-              <a href="https://maps.app.goo.gl/zMh1Mafg52SV6TYL9"><strong>Song Wat Road</strong></a><br>崧越路文青洗禮 📸<br>
+              <a href="https://maps.app.goo.gl/zMh1Mafg52SV6TYL9" target="_blank"><strong>Song Wat Road</strong></a><br>崧越路文青洗禮 📸<br>
               <img src="images/watstreet-1.jpeg">
               <img src="images/watstreet-2.jpeg">
               <img src="images/watstreet-3.jpeg">
-              <a href="https://maps.app.goo.gl/7J4JzUcZqzaFNMQW8"><strong>唐人街夜市</strong></a> 晚餐 🏮<br>
+              <a href="https://maps.app.goo.gl/7J4JzUcZqzaFNMQW8" target="_blank"><strong>唐人街夜市</strong></a> 晚餐 🏮<br>
               <img src="images/china.jpeg">
             </span>
           </li>
@@ -609,6 +663,12 @@
           <p class="day-footer-note__text">
             <strong style="font-size: 1.4em;">6/16 回程</strong><br>
             後面不想排了⋯⋯難過<br>
+          <div class="speech-bubble tl-bubble-wrap" style="margin-top:20px; margin-bottom:-10px;">
+            <svg width="196" height="71" viewBox="0 0 196 71" fill="none">
+              <rect x="2" y="2" width="192" height="54" rx="13" fill="#E8F7F5" stroke="#A8D8D0" stroke-width="1.5"/>
+            </svg>
+            <div class="speech-bubble__text">～期待下次再見～<br>See you Bangkok 🌴<br></div>
+          </div>
           </p>
         </div>
 
@@ -627,6 +687,20 @@
     ──────────────────────────────────── -->
     <div class="page" id="page-6">
       <div class="cover cover--back">
+
+        <!-- ✦ Floating sparkles back cover -->
+        <div class="float-sparkles float-sparkles--back" aria-hidden="true">
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+          <span class="sparkle">✦</span>
+        </div>
 
         <svg class="cover__deco" viewBox="0 0 390 700" xmlns="http://www.w3.org/2000/svg">
           <g opacity="0.14" stroke="white" stroke-width="1.5" fill="none">
@@ -691,8 +765,10 @@
        BOTTOM NAV
   ════════════════════════════════════════ -->
   <nav class="nav" aria-label="頁面導覽">
+    <!--<div class="nav__progress-track">
+      <div class="nav__progress-fill" id="nav-progress"></div>
+    </div>-->
     <div class="nav__inner">
-      <!--<p class="nav__label">Pages</p>-->
       <div class="nav__dots">
         <button class="nav__dot active" data-page="0">✦</button>
         <button class="nav__dot" data-page="1">D1</button>
@@ -712,29 +788,97 @@
   <script>
     const TOTAL = 7;
     let current = 0;
+    let isAnimating = false;
 
-    const prevBtn    = document.getElementById('prev-btn');
-    const nextBtn    = document.getElementById('next-btn');
-    const counter    = document.getElementById('page-counter');
-    const navDots    = document.querySelectorAll('.nav__dot');
+    const prevBtn  = document.getElementById('prev-btn');
+    const nextBtn  = document.getElementById('next-btn');
+    const navDots  = document.querySelectorAll('.nav__dot');
+    const progress = document.getElementById('nav-progress');
 
-    function goTo(n) {
-      if (n < 0 || n >= TOTAL) return;
+    // ── Countdown ──────────────────────────────────────────
+    function updateCountdown() {
+      const target    = new Date('2026-06-11T20:45:00+08:00');
+      const now       = new Date();
+      const diff      = target - now;
+      const el        = document.getElementById('countdown');
+      if (!el) return;
 
-      // Deactivate old page + dot
-      document.getElementById('page-' + current).classList.remove('active');
+      if (diff <= 0) {
+        el.textContent = '✈ 出發了！'; return;
+      }
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff % 86400000) / 3600000);
+      const m = Math.floor((diff % 3600000)  / 60000);
+      const s = Math.floor((diff % 60000)    / 1000);
+      el.innerHTML =
+        `<span class="cd-num">${d}</span><span class="cd-unit">天</span>` +
+        `<span class="cd-num">${String(h).padStart(2,'0')}</span><span class="cd-unit">時</span>` +
+        `<span class="cd-num">${String(m).padStart(2,'0')}</span><span class="cd-unit">分</span>` +
+        `<span class="cd-num">${String(s).padStart(2,'0')}</span><span class="cd-unit">秒</span>`;
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // ── Progress bar ───────────────────────────────────────
+    function updateProgress(n) {
+      if (!progress) return;
+      // 0 = cover (0%), 6 = back cover (100%), days 1-5 in between
+      const pct = Math.round((n / (TOTAL - 1)) * 100);
+      progress.style.width = pct + '%';
+    }
+
+    // ── Page transition ────────────────────────────────────
+    function goTo(n, direction) {
+      if (n < 0 || n >= TOTAL || isAnimating) return;
+      isAnimating = true;
+
+      const fromEl = document.getElementById('page-' + current);
+      const toEl   = document.getElementById('page-' + n);
+      const dir    = direction !== undefined ? direction : (n > current ? 1 : -1);
+
+      // Deactivate nav dot
       navDots[current].classList.remove('active');
 
-      current = n;
+      // Slide OUT the current page
+      fromEl.classList.add(dir > 0 ? 'slide-out-left' : 'slide-out-right');
 
-      // Activate new page + dot
-      document.getElementById('page-' + current).classList.add('active');
-      navDots[current].classList.add('active');
+      // Prepare incoming page: position off-screen, make visible
+      toEl.style.display = 'block';
+      toEl.classList.add(dir > 0 ? 'slide-in-from-right' : 'slide-in-from-left');
 
-      prevBtn.disabled = current === 0;
-      nextBtn.disabled = current === TOTAL - 1;
-      counter.textContent = (current + 1) + ' / ' + TOTAL;
+      // Trigger reflow so the starting position is painted before transition
+      toEl.offsetHeight;
+
+      // Animate in
+      requestAnimationFrame(() => {
+        toEl.classList.remove('slide-in-from-right', 'slide-in-from-left');
+        toEl.classList.add('slide-in-active');
+      });
+
+      // Cleanup after animation
+      setTimeout(() => {
+        fromEl.classList.remove('active', 'slide-out-left', 'slide-out-right');
+        fromEl.style.display = '';
+        toEl.classList.remove('slide-in-active');
+        toEl.classList.add('active');
+
+        current = n;
+        navDots[current].classList.add('active');
+        prevBtn.disabled = current === 0;
+        nextBtn.disabled = current === TOTAL - 1;
+        updateProgress(current);
+        isAnimating = false;
+
+        // Scroll page content to top on each transition
+        toEl.querySelector('.day-page, .cover') &&
+          toEl.scrollIntoView({ behavior: 'instant' });
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }, 420);
     }
+
+    // Init state
+    updateProgress(0);
+    prevBtn.disabled = true;
 
     // Arrow buttons
     prevBtn.addEventListener('click', () => goTo(current - 1));
@@ -745,23 +889,33 @@
       dot.addEventListener('click', () => goTo(Number(dot.dataset.page)));
     });
 
+    // "Start exploring" button on cover
+    const startBtn = document.getElementById('start-btn');
+    if (startBtn) startBtn.addEventListener('click', () => goTo(1, 1));
+
     // Keyboard
     document.addEventListener('keydown', e => {
-      if (e.key === 'ArrowRight') goTo(current + 1);
-      if (e.key === 'ArrowLeft')  goTo(current - 1);
+      if (e.key === 'ArrowRight') goTo(current + 1,  1);
+      if (e.key === 'ArrowLeft')  goTo(current - 1, -1);
     });
 
     // Touch / swipe
     let touchStartX = 0;
+    let touchStartY = 0;
     const book = document.querySelector('.book');
 
     book.addEventListener('touchstart', e => {
       touchStartX = e.touches[0].clientX;
+      touchStartY = e.touches[0].clientY;
     }, { passive: true });
 
     book.addEventListener('touchend', e => {
-      const diff = touchStartX - e.changedTouches[0].clientX;
-      if (Math.abs(diff) > 40) goTo(diff > 0 ? current + 1 : current - 1);
+      const dx = touchStartX - e.changedTouches[0].clientX;
+      const dy = touchStartY - e.changedTouches[0].clientY;
+      // Only trigger if horizontal swipe is dominant
+      if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 120) {
+        goTo(dx > 0 ? current + 1 : current - 1, dx > 0 ? 1 : -1);
+      }
     }, { passive: true });
   </script>
 
